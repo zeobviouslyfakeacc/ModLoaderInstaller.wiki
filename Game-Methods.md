@@ -5,3 +5,4 @@
 HUDMessage.AddMessage(string message, bool highPriority);
 HUDMessage.AddMessage(string message, float numSeconds, bool highPriority);
 ```
+
