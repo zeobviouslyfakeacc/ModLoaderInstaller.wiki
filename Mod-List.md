@@ -1,5 +1,3 @@
-## Mod List
-
 - **[AdjustableDifficulty](https://github.com/the-caconym/TLDAdjustableDifficulty)** by **TheCaconym**
   - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
 - **[Binoculars](https://github.com/WulfMarius/Binoculars)** by **WulfMarius**
