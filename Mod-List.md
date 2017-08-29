@@ -7,6 +7,8 @@
   - Type `help` for a list of commands and press TAB to autocomplete
 - **[DisableBreathEffect](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/DisableBreathEffect)** by **zeobviouslyfakeacc**
   - Remove the breath cloud that keeps obstructing your view in the dark!
+- **[Disable-Chromatic-Aberration](https://github.com/WulfMarius/Disable-Chromatic-Aberration)** by **WulfMarius**
+  - Removes [the annoying camera effect](https://en.wikipedia.org/wiki/Chromatic_aberration) that causes colors to separate near the edges of your screen!
 - **[DisableTracking](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/DisableTracking)** by **zeobviouslyfakeacc**
   - Stop the game from sending unanonymized data about how you play to `api.gameanalytics.com`!
   - That tracking service is "free", and their parent company does personalized advertising. Guess what your data is being used for.
