@@ -1,5 +1,7 @@
 - **[AdjustableDifficulty](https://github.com/the-caconym/TLDAdjustableDifficulty)** by **TheCaconym**
   - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
+- **[Better-Night-Sky](https://github.com/WulfMarius/Better-Night-Sky)** by **WulfMarius**
+  - Replaces the stock night sky with a better looking and much more realistic one!
 - **[Binoculars](https://github.com/WulfMarius/Binoculars)** by **WulfMarius**
   - Adds binoculars that allow you to see far away buildings and animals!
 - **[DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console)** by **FINDarkside**
