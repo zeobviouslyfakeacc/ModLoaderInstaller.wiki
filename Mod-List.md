@@ -1,7 +1,11 @@
 - **[AdjustableDifficulty](https://github.com/the-caconym/TLDAdjustableDifficulty)** by **TheCaconym**
   - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
+- **[Better-Fuel-Management](https://github.com/WulfMarius/Better-Fuel-Management)** by **WulfMarius**
+  - Want to drain fuel out of your lantern? Don't like fuel canisters appearing from thin air and disappearing again when they're empty? In that case, you should definitely get this mod!
 - **[Better-Night-Sky](https://github.com/WulfMarius/Better-Night-Sky)** by **WulfMarius**
   - Replaces the stock night sky with a better looking and much more realistic one!
+- **[Better-Placing](https://github.com/WulfMarius/Better-Placing)** by **WulfMarius**
+  - Allows you to rotate and neatly stack items! Check out this [demonstration video](https://www.youtube.com/watch?v=LoJ49AhSNTY)!
 - **[Binoculars](https://github.com/WulfMarius/Binoculars)** by **WulfMarius**
   - Adds binoculars that allow you to see far away buildings and animals!
 - **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
@@ -18,6 +22,8 @@
   - That tracking service is "free", and their parent company does personalized advertising. Guess what your data is being used for.
 - **[DurableWhetstone](https://github.com/WulfMarius/DurableWhetstone)** by **WulfMarius**
   - Greatly increases the durability of whetstones!
+- **[Food-Pack](https://github.com/WulfMarius/Food-Pack)** by **WulfMarius**
+  - Enhance your diet with these awesome new food items!
 - **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
   - Lets you look out the back window in cars!
 - **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/RememberBreakDownItem)** by **zeobviouslyfakeacc**
