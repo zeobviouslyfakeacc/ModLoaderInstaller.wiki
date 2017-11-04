@@ -1,3 +1,5 @@
+**Need help installing mods?** Please check out [WulfMarius' tutorial](https://github.com/WulfMarius/ModComponent/wiki/Installing-a-Mod).
+
 - **[AdjustableDifficulty](https://github.com/the-caconym/TLDAdjustableDifficulty)** by **TheCaconym**
   - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
 - **[Better-Fuel-Management](https://github.com/WulfMarius/Better-Fuel-Management)** by **WulfMarius**
