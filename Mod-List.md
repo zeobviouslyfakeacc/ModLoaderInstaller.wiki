@@ -4,12 +4,16 @@
   - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
 - **[Better-Fuel-Management](https://github.com/WulfMarius/Better-Fuel-Management)** by **WulfMarius**
   - Want to drain fuel out of your lantern? Don't like fuel canisters appearing from thin air and disappearing again when they're empty? In that case, you should definitely get this mod!
+- **[Better-Water-Management](https://github.com/WulfMarius/Better-Water-Management)** by **WulfMarius**
+  - Just like Better-Fuel-Management, but this time for water. This will also require using pots or pan for boiling snow.
 - **[Better-Night-Sky](https://github.com/WulfMarius/Better-Night-Sky)** by **WulfMarius**
   - Replaces the stock night sky with a better looking and much more realistic one!
 - **[Better-Placing](https://github.com/WulfMarius/Better-Placing)** by **WulfMarius**
   - Allows you to rotate and neatly stack items! Check out this [demonstration video](https://www.youtube.com/watch?v=LoJ49AhSNTY)!
 - **[Binoculars](https://github.com/WulfMarius/Binoculars)** by **WulfMarius**
   - Adds binoculars that allow you to see far away buildings and animals!
+- **[Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)** by **WulfMarius**
+  - Additional style choices. Includes Ski Goggles that actually block some of the bright light outdoors.
 - **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
   - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
 - **[DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console)** by **FINDarkside**
@@ -17,6 +21,8 @@
   - Type `help` for a list of commands and press TAB to autocomplete
 - **[DisableBreathEffect](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/DisableBreathEffect)** by **zeobviouslyfakeacc**
   - Remove the breath cloud that keeps obstructing your view in the dark!
+- **[Disable-Cabin-Fever](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/Disable-Cabin-Fever)** by **WulfMarius**
+  - Disable cabin fever entirely on all experience modes!
 - **[Disable-Chromatic-Aberration](https://github.com/WulfMarius/Disable-Chromatic-Aberration)** by **WulfMarius**
   - Removes [the annoying camera effect](https://en.wikipedia.org/wiki/Chromatic_aberration) that causes colors to separate near the edges of your screen!
 - **[DisableTracking](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/DisableTracking)** by **zeobviouslyfakeacc**
@@ -28,6 +34,8 @@
   - Enhance your diet with these awesome new food items!
 - **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
   - Lets you look out the back window in cars!
+- **[Preselect-Struggle-Weapon](https://github.com/WulfMarius/Preselect-Struggle-Weapon)** by **WulfMarius**
+  - Decide which weapon you will use in a wolf struggle in the comfort of your cabin.
 - **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/RememberBreakDownItem)** by **zeobviouslyfakeacc**
   - Remembers the tool you've last used to break down that item.
   - Tired of having to switch from the hatchet to 'no tool' when breaking down branches? Then this mod is for you!
