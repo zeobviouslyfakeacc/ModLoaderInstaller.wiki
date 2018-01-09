@@ -36,6 +36,8 @@
   - Lets you look out the back window in cars!
 - **[Preselect-Struggle-Weapon](https://github.com/WulfMarius/Preselect-Struggle-Weapon)** by **WulfMarius**
   - Decide which weapon you will use in a wolf struggle in the comfort of your cabin.
+- **[Quick-Wittted](https://github.com/felipeds/Quick-Wittted)** by **felipeds**
+  - Bored by how long walking from A to B takes? This mod doubles your movement speed!
 - **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/RememberBreakDownItem)** by **zeobviouslyfakeacc**
   - Remembers the tool you've last used to break down that item.
   - Tired of having to switch from the hatchet to 'no tool' when breaking down branches? Then this mod is for you!
