@@ -30,6 +30,8 @@
   - That tracking service is "free", and their parent company does personalized advertising. Guess what your data is being used for.
 - **[DurableWhetstone](https://github.com/WulfMarius/DurableWhetstone)** by **WulfMarius**
   - Greatly increases the durability of whetstones!
+- **[FasterActionMod](https://github.com/felipeds/FasterActionMod)** by **felipeds**
+  - This mod greatly speeds up many interactions that result in you waiting!
 - **[Food-Pack](https://github.com/WulfMarius/Food-Pack)** by **WulfMarius**
   - Enhance your diet with these awesome new food items!
 - **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
