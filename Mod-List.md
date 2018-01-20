@@ -4,12 +4,14 @@
   - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
 - **[Better-Fuel-Management](https://github.com/WulfMarius/Better-Fuel-Management)** by **WulfMarius**
   - Want to drain fuel out of your lantern? Don't like fuel canisters appearing from thin air and disappearing again when they're empty? In that case, you should definitely get this mod!
-- **[Better-Water-Management](https://github.com/WulfMarius/Better-Water-Management)** by **WulfMarius**
-  - Just like Better-Fuel-Management, but this time for water. This will also require using pots or pan for boiling snow.
 - **[Better-Night-Sky](https://github.com/WulfMarius/Better-Night-Sky)** by **WulfMarius**
   - Replaces the stock night sky with a better looking and much more realistic one!
 - **[Better-Placing](https://github.com/WulfMarius/Better-Placing)** by **WulfMarius**
   - Allows you to rotate and neatly stack items! Check out this [demonstration video](https://www.youtube.com/watch?v=LoJ49AhSNTY)!
+- **[Better-Water-Management](https://github.com/WulfMarius/Better-Water-Management)** by **WulfMarius**
+  - Just like Better-Fuel-Management, but this time for water. This will also require using pots or pan for boiling snow.
+- **[BetterStart](https://github.com/felipeds/BetterStart)** by **felipeds**
+  - This mod lets you customize which items you want to start a new game with.
 - **[Binoculars](https://github.com/WulfMarius/Binoculars)** by **WulfMarius**
   - Adds binoculars that allow you to see far away buildings and animals!
 - **[Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)** by **WulfMarius**
