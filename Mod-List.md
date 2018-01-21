@@ -14,6 +14,8 @@
   - This mod lets you customize which items you want to start a new game with.
 - **[Binoculars](https://github.com/WulfMarius/Binoculars)** by **WulfMarius**
   - Adds binoculars that allow you to see far away buildings and animals!
+- **[BowDrill](https://github.com/felipeds/TLDBowDrill)** by **felipeds**
+  - This mod lets you craft a new fire starting item: a bow drill!
 - **[Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)** by **WulfMarius**
   - Additional style choices. Includes Ski Goggles that actually block some of the bright light outdoors.
 - **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
