@@ -25,17 +25,19 @@
 - **[DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console)** by **FINDarkside**
   - Enables the developer console, which can be opened by pressing F1
   - Type `help` for a list of commands and press TAB to autocomplete
-- **[DisableBreathEffect](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/DisableBreathEffect)** by **zeobviouslyfakeacc**
+- **[DisableBreathEffect](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Remove the breath cloud that keeps obstructing your view in the dark!
-- **[Disable-Cabin-Fever](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/Disable-Cabin-Fever)** by **WulfMarius**
+- **[Disable-Cabin-Fever](https://github.com/zeobviouslyfakeacc/MiniMods)** by **WulfMarius**
   - Disable cabin fever entirely on all experience modes!
 - **[Disable-Chromatic-Aberration](https://github.com/WulfMarius/Disable-Chromatic-Aberration)** by **WulfMarius**
   - Removes [the annoying camera effect](https://en.wikipedia.org/wiki/Chromatic_aberration) that causes colors to separate near the edges of your screen!
-- **[DisableTracking](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/DisableTracking)** by **zeobviouslyfakeacc**
+- **[DisableTracking](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Stop the game from sending unanonymized data about how you play to `api.gameanalytics.com`!
   - That tracking service is "free", and their parent company does personalized advertising. Guess what your data is being used for.
 - **[DurableWhetstone](https://github.com/WulfMarius/DurableWhetstone)** by **WulfMarius**
   - Greatly increases the durability of whetstones!
+- **[EnableStatusBarPercentages](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
+  - In the first aid screen, shows a percentage value of how cold, tired, thirsty and hungry you are.
 - **[FasterActionMod](https://github.com/felipeds/FasterActionMod)** by **felipeds**
   - This mod greatly speeds up many interactions that result in you waiting!
 - **[Food-Pack](https://github.com/WulfMarius/Food-Pack)** by **WulfMarius**
@@ -46,7 +48,7 @@
   - Decide which weapon you will use in a wolf struggle in the comfort of your cabin.
 - **[Quick-Wittted](https://github.com/felipeds/Quick-Wittted)** by **felipeds**
   - Hate being stuck at low skill levels? This mod doubles the speed at which the player learns skills!
-- **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/RememberBreakDownItem)** by **zeobviouslyfakeacc**
+- **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Remembers the tool you've last used to break down that item.
   - Tired of having to switch from the hatchet to 'no tool' when breaking down branches? Then this mod is for you!
 - **[ShowMapLocation](https://github.com/WulfMarius/ShowMapLocation/)** by **WulfMarius**
@@ -56,7 +58,7 @@
   - This mod will skip the intro in its entirety and opens the main menu as fast as possible!
 - **[UModTld](http://ubersoft.org/umodtld/)** by **UberFoX** and **FINDarkside**
   - An alternative console and cheating tool, with a few extra features such as adding jumping and enabling stacking of items!
-- **[WildlifeBegone](https://github.com/zeobviouslyfakeacc/MiniMods/tree/master/WildlifeBegone)** by **zeobviouslyfakeacc**
+- **[WildlifeBegone](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Drastically the number of animals you'll encounter and increases their respawn times. No more 3 days wolf respawns!
 
 If you've created a mod and would like it to be included in this list, please contact me! 😃 
