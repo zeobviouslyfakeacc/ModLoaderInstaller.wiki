@@ -59,6 +59,6 @@
 - **[UModTld](http://ubersoft.org/umodtld/)** by **UberFoX** and **FINDarkside**
   - An alternative console and cheating tool, with a few extra features such as adding jumping and enabling stacking of items!
 - **[WildlifeBegone](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
-  - Drastically the number of animals you'll encounter and increases their respawn times. No more 3 days wolf respawns!
+  - Drastically reduces the number of animals you'll encounter and increases their respawn times. No more 3 days wolf respawns!
 
 If you've created a mod and would like it to be included in this list, please contact me! 😃 
