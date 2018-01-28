@@ -3,7 +3,7 @@
 - **[AdjustableDifficulty](https://github.com/the-caconym/TLDAdjustableDifficulty)** by **TheCaconym**
   - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
 - **[Ankle-Support](https://github.com/WulfMarius/Ankle-Support)** by **WulfMarius**
-  - "Ouch, that smarts!" - Wear shoes to reduce the chance of getting sprained ankles!
+  - "Ouch, that smarts!" - Reduces the chance of getting sprained ankles depending on what shoes you wear!
 - **[Better-Fuel-Management](https://github.com/WulfMarius/Better-Fuel-Management)** by **WulfMarius**
   - Want to drain fuel out of your lantern? Don't like fuel canisters appearing from thin air and disappearing again when they're empty? In that case, you should definitely get this mod!
 - **[Better-Night-Sky](https://github.com/WulfMarius/Better-Night-Sky)** by **WulfMarius**
