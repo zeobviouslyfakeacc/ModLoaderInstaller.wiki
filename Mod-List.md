@@ -27,7 +27,7 @@
   - Type `help` for a list of commands and press TAB to autocomplete
 - **[DisableBreathEffect](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Remove the breath cloud that keeps obstructing your view in the dark!
-- **[Disable-Cabin-Fever](https://github.com/zeobviouslyfakeacc/MiniMods)** by **WulfMarius**
+- **[Disable-Cabin-Fever](https://github.com/WulfMarius/Disable-Cabin-Fever)** by **WulfMarius**
   - Disable cabin fever entirely on all experience modes!
 - **[Disable-Chromatic-Aberration](https://github.com/WulfMarius/Disable-Chromatic-Aberration)** by **WulfMarius**
   - Removes [the annoying camera effect](https://en.wikipedia.org/wiki/Chromatic_aberration) that causes colors to separate near the edges of your screen!
