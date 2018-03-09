@@ -34,7 +34,7 @@
 - **[DisableTracking](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Stop the game from sending unanonymized data about how you play to `api.gameanalytics.com`!
   - That tracking service is "free", and their parent company does personalized advertising. Guess what your data is being used for.
-- **[DurableWhetstone](https://github.com/WulfMarius/DurableWhetstone)** by **WulfMarius**
+- **[Durable-Whetstone](https://github.com/WulfMarius/Durable-Whetstone)** by **WulfMarius**
   - Greatly increases the durability of whetstones!
 - **[EnableStatusBarPercentages](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - In the first aid screen, shows a percentage value of how cold, tired, thirsty and hungry you are.
@@ -51,7 +51,7 @@
 - **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Remembers the tool you've last used to break down that item.
   - Tired of having to switch from the hatchet to 'no tool' when breaking down branches? Then this mod is for you!
-- **[ShowMapLocation](https://github.com/WulfMarius/ShowMapLocation/)** by **WulfMarius**
+- **[Show-Map-Location](https://github.com/WulfMarius/Show-Map-Location/)** by **WulfMarius**
   - Shows you where you are on the in-game map!
 - **[SkipIntro](https://github.com/The5heepDev/SkipIntro)** by **ossian**
   - Tired of having to sit through the into until you can finally press ESC, after which it takes eternities for the main menu to show up?
