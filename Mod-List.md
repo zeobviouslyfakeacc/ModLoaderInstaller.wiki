@@ -10,6 +10,8 @@
   - Replaces the stock night sky with a better looking and much more realistic one!
 - **[Better-Placing](https://github.com/WulfMarius/Better-Placing)** by **WulfMarius**
   - Allows you to rotate and neatly stack items! Check out this [demonstration video](https://www.youtube.com/watch?v=LoJ49AhSNTY)!
+- **[Better-Stacking](https://github.com/WulfMarius/Better-Stacking)** by **WulfMarius**
+  - Reduce clutter by allowing more items to be stacked in your inventory.
 - **[Better-Water-Management](https://github.com/WulfMarius/Better-Water-Management)** by **WulfMarius**
   - Just like Better-Fuel-Management, but this time for water. This will also require using pots or pan for boiling snow.
 - **[BetterStart](https://github.com/felipeds/BetterStart)** by **felipeds**
@@ -44,6 +46,10 @@
   - Enhance your diet with these awesome new food items!
 - **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
   - Lets you look out the back window in cars!
+- **[Instrument-Pack](https://github.com/WulfMarius/Instrument-Pack)** by **WulfMarius**
+  - Learn to play your favourite songs on the guitar while sitting around the campfire.
+- **[Lonely-Orca](https://github.com/WulfMarius/Lonely-Orca)** by **WulfMarius**
+  - Can you spot the lonely orca living in Desolation Point?
 - **[Preselect-Struggle-Weapon](https://github.com/WulfMarius/Preselect-Struggle-Weapon)** by **WulfMarius**
   - Decide which weapon you will use in a wolf struggle in the comfort of your cabin.
 - **[Quick-Wittted](https://github.com/felipeds/Quick-Wittted)** by **felipeds**
@@ -51,11 +57,15 @@
 - **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Remembers the tool you've last used to break down that item.
   - Tired of having to switch from the hatchet to 'no tool' when breaking down branches? Then this mod is for you!
+- **[Remove-Campfire](https://github.com/WulfMarius/Remove-Campfire)** by **wulfMarius**
+  - No more littering the world with burnt out campfires! Taking charcoal will now also remove campfires entirely.
 - **[Show-Map-Location](https://github.com/WulfMarius/Show-Map-Location/)** by **WulfMarius**
   - Shows you where you are on the in-game map!
 - **[SkipIntro](https://github.com/The5heepDev/SkipIntro)** by **ossian**
-  - Tired of having to sit through the into until you can finally press ESC, after which it takes eternities for the main menu to show up?
+  - Tired of having to sit through the intro until you can finally press ESC, after which it takes eternities for the main menu to show up?
   - This mod will skip the intro in its entirety and opens the main menu as fast as possible!
+- **[Toggle-HUD](https://github.com/WulfMarius/Toggle-HUD)** by **WulfMarius**
+  - The HUD will not disappear automatically after some time, but stay until you disable it again.
 - **[UModTld](http://ubersoft.org/umodtld/)** by **UberFoX** and **FINDarkside**
   - An alternative console and cheating tool, with a few extra features such as adding jumping and enabling stacking of items!
 - **[WildlifeBegone](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
