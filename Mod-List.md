@@ -1,7 +1,7 @@
 **Need help installing mods?** Please check out [WulfMarius' tutorial](https://github.com/WulfMarius/ModComponent/wiki/Installing-a-Mod).
 
-- **[AdjustableDifficulty](https://github.com/the-caconym/TLDAdjustableDifficulty)** by **TheCaconym**
-  - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
+### Mods
+
 - **[Ankle-Support](https://github.com/WulfMarius/Ankle-Support)** by **WulfMarius**
   - "Ouch, that smarts!" - Reduces the chance of getting sprained ankles depending on what shoes you wear!
 - **[Better-Fuel-Management](https://github.com/WulfMarius/Better-Fuel-Management)** by **WulfMarius**
@@ -14,16 +14,10 @@
   - Reduce clutter by allowing more items to be stacked in your inventory.
 - **[Better-Water-Management](https://github.com/WulfMarius/Better-Water-Management)** by **WulfMarius**
   - Just like Better-Fuel-Management, but this time for water. This will also require using pots or pan for boiling snow.
-- **[BetterStart](https://github.com/felipeds/BetterStart)** by **felipeds**
-  - This mod lets you customize which items you want to start a new game with.
 - **[Binoculars](https://github.com/WulfMarius/Binoculars)** by **WulfMarius**
   - Adds binoculars that allow you to see far away buildings and animals!
-- **[BowDrill](https://github.com/felipeds/TLDBowDrill)** by **felipeds**
-  - This mod lets you craft a new fire starting item: a bow drill!
 - **[Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)** by **WulfMarius**
   - Additional style choices. Includes Ski Goggles that actually block some of the bright light outdoors.
-- **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
-  - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
 - **[DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console)** by **FINDarkside**
   - Enables the developer console, which can be opened by pressing F1
   - Type `help` for a list of commands and press TAB to autocomplete
@@ -33,15 +27,10 @@
   - Disable cabin fever entirely on all experience modes!
 - **[Disable-Chromatic-Aberration](https://github.com/WulfMarius/Disable-Chromatic-Aberration)** by **WulfMarius**
   - Removes [the annoying camera effect](https://en.wikipedia.org/wiki/Chromatic_aberration) that causes colors to separate near the edges of your screen!
-- **[DisableTracking](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
-  - Stop the game from sending unanonymized data about how you play to `api.gameanalytics.com`!
-  - That tracking service is "free", and their parent company does personalized advertising. Guess what your data is being used for.
 - **[Durable-Whetstone](https://github.com/WulfMarius/Durable-Whetstone)** by **WulfMarius**
   - Greatly increases the durability of whetstones!
 - **[EnableStatusBarPercentages](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - In the first aid screen, shows a percentage value of how cold, tired, thirsty and hungry you are.
-- **[FasterActionMod](https://github.com/felipeds/FasterActionMod)** by **felipeds**
-  - This mod greatly speeds up many interactions that result in you waiting!
 - **[Food-Pack](https://github.com/WulfMarius/Food-Pack)** by **WulfMarius**
   - Enhance your diet with these awesome new food items!
 - **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
@@ -52,18 +41,13 @@
   - Can you spot the lonely orca living in Desolation Point?
 - **[Preselect-Struggle-Weapon](https://github.com/WulfMarius/Preselect-Struggle-Weapon)** by **WulfMarius**
   - Decide which weapon you will use in a wolf struggle in the comfort of your cabin.
-- **[Quick-Wittted](https://github.com/felipeds/Quick-Wittted)** by **felipeds**
-  - Hate being stuck at low skill levels? This mod doubles the speed at which the player learns skills!
 - **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Remembers the tool you've last used to break down that item.
   - Tired of having to switch from the hatchet to 'no tool' when breaking down branches? Then this mod is for you!
-- **[Remove-Campfire](https://github.com/WulfMarius/Remove-Campfire)** by **wulfMarius**
+- **[Remove-Campfire](https://github.com/WulfMarius/Remove-Campfire)** by **WulfMarius**
   - No more littering the world with burnt out campfires! Taking charcoal will now also remove campfires entirely.
 - **[Show-Map-Location](https://github.com/WulfMarius/Show-Map-Location/)** by **WulfMarius**
   - Shows you where you are on the in-game map!
-- **[SkipIntro](https://github.com/The5heepDev/SkipIntro)** by **ossian**
-  - Tired of having to sit through the intro until you can finally press ESC, after which it takes eternities for the main menu to show up?
-  - This mod will skip the intro in its entirety and opens the main menu as fast as possible!
 - **[Toggle-HUD](https://github.com/WulfMarius/Toggle-HUD)** by **WulfMarius**
   - The HUD will not disappear automatically after some time, but stay until you disable it again.
 - **[UModTld](http://ubersoft.org/umodtld/)** by **UberFoX** and **FINDarkside**
@@ -72,3 +56,23 @@
   - Drastically reduces the number of animals you'll encounter and increases their respawn times. No more 3 days wolf respawns!
 
 If you've created a mod and would like it to be included in this list, please contact me! 😃 
+
+### Outdated
+
+(These mods haven't been updated in a quite while and probably don't work with TLD v1.27 and newer)
+
+- **[AdjustableDifficulty](https://github.com/the-caconym/TLDAdjustableDifficulty)** by **TheCaconym**
+  - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
+- **[BetterStart](https://github.com/felipeds/BetterStart)** by **felipeds**
+  - This mod lets you customize which items you want to start a new game with.
+- **[BowDrill](https://github.com/felipeds/TLDBowDrill)** by **felipeds**
+  - This mod lets you craft a new fire starting item: a bow drill!
+- **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
+  - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
+- **[FasterActionMod](https://github.com/felipeds/FasterActionMod)** by **felipeds**
+  - This mod greatly speeds up many interactions that result in you waiting!
+- **[Quick-Wittted](https://github.com/felipeds/Quick-Wittted)** by **felipeds**
+  - Hate being stuck at low skill levels? This mod doubles the speed at which the player learns skills!
+- **[SkipIntro](https://github.com/The5heepDev/SkipIntro)** by **ossian**
+  - Tired of having to sit through the intro until you can finally press ESC, after which it takes eternities for the main menu to show up?
+  - This mod will skip the intro in its entirety and opens the main menu as fast as possible!
