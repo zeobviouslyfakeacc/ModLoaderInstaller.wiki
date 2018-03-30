@@ -41,6 +41,9 @@
   - Can you spot the lonely orca living in Desolation Point?
 - **[Preselect-Struggle-Weapon](https://github.com/WulfMarius/Preselect-Struggle-Weapon)** by **WulfMarius**
   - Decide which weapon you will use in a wolf struggle in the comfort of your cabin.
+- **[Relentless Night](http://www.moddb.com/mods/relentlessnight)** by **ShieldHeart**
+  - The earth's rotation is slowing down, making days and nights longer. The player must take advantage of the longer days and the warmer temperatures to prepare for the next even longer and colder dark.
+  - Eventually, the planet becomes tidally locked with the sun, leaving you in perpetual darkness. How long will you survive?
 - **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Remembers the tool you've last used to break down that item.
   - Tired of having to switch from the hatchet to 'no tool' when breaking down branches? Then this mod is for you!
