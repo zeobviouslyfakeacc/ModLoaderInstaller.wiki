@@ -37,6 +37,8 @@
   - Enhance your diet with these awesome new food items!
 - **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
   - Lets you look out the back window in cars!
+- **[Hunger Revamped](https://github.com/zeobviouslyfakeacc/HungerRevamped)** by **zeobviouslyfakeacc**
+  - Greatly improves the hunger system by separating hunger and stored calories! No more 600 calories per day!
 - **[Instrument-Pack](https://github.com/WulfMarius/Instrument-Pack)** by **WulfMarius**
   - Learn to play your favourite songs on the guitar while sitting around the campfire.
 - **[Lonely-Orca](https://github.com/WulfMarius/Lonely-Orca)** by **WulfMarius**
