@@ -18,6 +18,8 @@
   - Adds binoculars that allow you to see far away buildings and animals!
 - **[Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)** by **WulfMarius**
   - Additional style choices. Includes Ski Goggles that actually block some of the bright light outdoors.
+- **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
+  - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
 - **[DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console)** by **FINDarkside**
   - Enables the developer console, which can be opened by pressing F1
   - Type `help` for a list of commands and press TAB to autocomplete
@@ -70,8 +72,6 @@ If you've created a mod and would like it to be included in this list, please co
   - This mod lets you customize which items you want to start a new game with.
 - **[BowDrill](https://github.com/felipeds/TLDBowDrill)** by **felipeds**
   - This mod lets you craft a new fire starting item: a bow drill!
-- **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
-  - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
 - **[FasterActionMod](https://github.com/felipeds/FasterActionMod)** by **felipeds**
   - This mod greatly speeds up many interactions that result in you waiting!
 - **[Quick-Wittted](https://github.com/felipeds/Quick-Wittted)** by **felipeds**
