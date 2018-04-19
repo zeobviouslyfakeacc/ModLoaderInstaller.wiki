@@ -31,18 +31,24 @@
   - Removes [the annoying camera effect](https://en.wikipedia.org/wiki/Chromatic_aberration) that causes colors to separate near the edges of your screen!
 - **[Durable-Whetstone](https://github.com/WulfMarius/Durable-Whetstone)** by **WulfMarius**
   - Greatly increases the durability of whetstones!
+- **[EnableFeatProgressInCustomMode](https://github.com/zeobviouslyfakeacc/EnableFeatProgressInCustomMode)** by **zeobviouslyfakeacc**
+    - The v1.29 update turned off Feat progress in custom mode games - this mod turns it back on!
 - **[EnableStatusBarPercentages](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - In the first aid screen, shows a percentage value of how cold, tired, thirsty and hungry you are.
 - **[Food-Pack](https://github.com/WulfMarius/Food-Pack)** by **WulfMarius**
   - Enhance your diet with these awesome new food items!
 - **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
   - Lets you look out the back window in cars!
+- **[Home-Improvement](https://github.com/WulfMarius/Home-Improvement)** by **WulfMarius**
+  - Want to clean up your base by repairing wooden drawers and cleaning up paper scraps? This mod is for you! 
 - **[Hunger Revamped](https://github.com/zeobviouslyfakeacc/HungerRevamped)** by **zeobviouslyfakeacc**
   - Greatly improves the hunger system by separating hunger and stored calories! No more 600 calories per day!
 - **[Instrument-Pack](https://github.com/WulfMarius/Instrument-Pack)** by **WulfMarius**
   - Learn to play your favourite songs on the guitar while sitting around the campfire.
 - **[Lonely-Orca](https://github.com/WulfMarius/Lonely-Orca)** by **WulfMarius**
   - Can you spot the lonely orca living in Desolation Point?
+- **[MouseMod](https://github.com/MikeyPdog/TLD-MouseMod)** by **MikeyPdog**
+  - This mod lets you enable or disable mouse acceleration and smoothing!
 - **[Preselect-Struggle-Weapon](https://github.com/WulfMarius/Preselect-Struggle-Weapon)** by **WulfMarius**
   - Decide which weapon you will use in a wolf struggle in the comfort of your cabin.
 - **[Relentless Night](http://www.moddb.com/mods/relentlessnight)** by **ShieldHeart**
