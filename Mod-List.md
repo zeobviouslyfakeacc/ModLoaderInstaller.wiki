@@ -20,6 +20,8 @@
   - Additional style choices. Includes Ski Goggles that actually block some of the bright light outdoors.
 - **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
   - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
+- **[DetectionRange](https://github.com/alextheregent/tld-GameTweaks)** by **alextheregent**
+  - This mod lets you change the distance at which animals detect you! Don't forget to edit the config file!
 - **[DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console)** by **FINDarkside**
   - Enables the developer console, which can be opened by pressing F1
   - Type `help` for a list of commands and press TAB to autocomplete
@@ -35,6 +37,8 @@
     - The v1.29 update turned off Feat progress in custom mode games - this mod turns it back on!
 - **[EnableStatusBarPercentages](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - In the first aid screen, shows a percentage value of how cold, tired, thirsty and hungry you are.
+- **[FasterActionRedux](https://github.com/alextheregent/tld-GameTweaks)** by **alextheregent**
+  - This mod greatly speeds up many interactions that would otherwise result in you waiting!
 - **[Food-Pack](https://github.com/WulfMarius/Food-Pack)** by **WulfMarius**
   - Enhance your diet with these awesome new food items!
 - **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
@@ -61,10 +65,16 @@
   - No more littering the world with burnt out campfires! Taking charcoal will now also remove campfires entirely.
 - **[Show-Map-Location](https://github.com/WulfMarius/Show-Map-Location/)** by **WulfMarius**
   - Shows you where you are on the in-game map!
+- **[SkipIntroRedux](https://github.com/alextheregent/tld-GameTweaks)** by **alextheregent**
+  - Skips the opening disclaimer and the intro to get you into the main menu as fast as possible!
 - **[Toggle-HUD](https://github.com/WulfMarius/Toggle-HUD)** by **WulfMarius**
   - The HUD will not disappear automatically after some time, but stay until you disable it again.
+- **[TweakRabbits](https://github.com/alextheregent/tld-GameTweaks)** by **alextheregent**
+  - Lets you change what happens to rabbits when they're hit by a stone! You can change the stun duration or even make stones kill rabbits right away.
 - **[UModTld](http://ubersoft.org/umodtld/)** by **UberFoX** and **FINDarkside**
   - An alternative console and cheating tool, with a few extra features such as adding jumping and enabling stacking of items!
+- **[WeaponCrosshair](https://github.com/alextheregent/tld-GameTweaks)** by **alextheregent**
+  - Shows the crosshair when throwing stones or - if enabled - even when using the bow or rifle!
 - **[WildlifeBegone](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
   - Drastically reduces the number of animals you'll encounter and increases their respawn times. No more 3 days wolf respawns!
 
