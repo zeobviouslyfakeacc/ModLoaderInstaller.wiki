@@ -71,6 +71,8 @@
   - Skips the opening disclaimer and the intro to get you into the main menu as fast as possible!
 - **[StruggleTweaks](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
   - Lets you change how much damage you do to wolves during a struggle!
+- **[TimeAccelerator](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
+  - Speed up... *everything*! You can change the acceleration speed and even assign a button to enable / disable the acceleration through the mod's config file.
 - **[Toggle-HUD](https://github.com/WulfMarius/Toggle-HUD)** by **WulfMarius**
   - The HUD will not disappear automatically after some time, but stay until you disable it again.
 - **[TweakRabbits](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
