@@ -18,6 +18,8 @@
   - Adds binoculars that allow you to see far away buildings and animals!
 - **[Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)** by **WulfMarius**
   - Additional style choices. Includes Ski Goggles that actually block some of the bright light outdoors.
+- **[CookingTweaks](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+  - Lets you change the time it takes to cook food and to process water!
 - **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
   - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
 - **[DetectionRange](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
