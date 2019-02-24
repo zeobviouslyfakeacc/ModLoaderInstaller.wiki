@@ -154,7 +154,7 @@ If you've created a mod and would like it to be included in this list, please co
 
 ### Outdated
 
-(These mods haven't been updated in a quite while and probably don't work with TLD v1.27 and newer)
+(These mods haven't been updated in a quite while and probably don't work with TLD v1.41 and newer)
 
 - **[AdjustableDifficulty](https://github.com/the-caconym/TLDAdjustableDifficulty)** by **TheCaconym**
   - Adjust the built-in difficulty settings as you like, for example Voyageur with Interloper-like weather!
