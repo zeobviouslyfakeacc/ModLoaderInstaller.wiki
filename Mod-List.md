@@ -1,7 +1,15 @@
+***
+
+### This list is always outdated. Please consider using WulfMarius's [Mod-Installer](https://github.com/WulfMarius/Mod-Installer/releases) for an up-to-date list of mods.
+
+***
+
 **Need help installing mods?** Please check out [WulfMarius' tutorial](https://github.com/WulfMarius/ModComponent/wiki/Installing-a-Mod).
 
 ### Mods
 
+- **[AmbientLights](https://github.com/Xpazeman/tld-ambient-lights)** by **Xpazeman**
+  - Greatly improves TLD's indoor lighting!
 - **[Ankle-Support](https://github.com/WulfMarius/Ankle-Support)** by **WulfMarius**
   - "Ouch, that smarts!" - Reduces the chance of getting sprained ankles depending on what shoes you wear!
 - **[Better-Fuel-Management](https://github.com/WulfMarius/Better-Fuel-Management)** by **WulfMarius**
@@ -13,78 +21,134 @@
 - **[Better-Stacking](https://github.com/WulfMarius/Better-Stacking)** by **WulfMarius**
   - Reduce clutter by allowing more items to be stacked in your inventory.
 - **[Better-Water-Management](https://github.com/WulfMarius/Better-Water-Management)** by **WulfMarius**
-  - Just like Better-Fuel-Management, but this time for water. This will also require using pots or pan for boiling snow.
+  - Water bottles don't vanish or appear as needed, but must be managed by the player.
+- **[BetterXP - Mending](https://github.com/MikeyPdog/TLD-Minimods/)** by **MikeyPdog**
+  - This mod requires you to gather Mending experience to be able to craft clothing.
 - **[Binoculars](https://github.com/WulfMarius/Binoculars)** by **WulfMarius**
   - Adds binoculars that allow you to see far away buildings and animals!
+- **[BreakDownCans](https://github.com/zeobviouslyfakeacc/BreakDownCans)** by **zeobviouslyfakeacc**
+  - Super simple mod, lets you break down cans for 1 piece of scrap metal.
+- **[CacheControl](https://github.com/zeobviouslyfakeacc/CacheControl)** by **zeobviouslyfakeacc**
+  - When starting a custom mode game, let's you select how many Prepper Caches should spawn in the world.
+- **[Change-FPS-Limit](https://github.com/zeobviouslyfakeacc/Change-FPS-Limit)** by **zeobviouslyfakeacc**
+  - This mod allows you to raise or lower the game's FPS limit, which is usually locked at 120 FPS.
 - **[Clothing-Pack](https://github.com/WulfMarius/Clothing-Pack)** by **WulfMarius**
-  - Additional style choices. Includes Ski Goggles that actually block some of the bright light outdoors.
-- **[CookingTweaks](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+  - Additional style choices! Includes Ski Goggles that actually block some of the bright light outdoors.
+- **[CookingTweaks](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - Lets you change the time it takes to cook food and to process water!
-- **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
-  - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
-- **[DetectionRange](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+- **[Deerskin coat](https://github.com/nbakulev/Deerskincoat)** by **nbakulev**
+  - This mod adds a new clothing item - a deerskin coat, created from cured deer hides and guts!
+- **[DetectionRange](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - This mod lets you change the distance at which animals detect you! Don't forget to edit the config file!
-- **[DeveloperConsole](https://github.com/FINDarkside/TLD-Developer-Console)** by **FINDarkside**
+- **[Developer-Console](https://github.com/FINDarkside/TLD-Developer-Console)** by **FINDarkside**
   - Enables the developer console, which can be opened by pressing F1
   - Type `help` for a list of commands and press TAB to autocomplete
-- **[DisableBreathEffect](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
-  - Remove the breath cloud that keeps obstructing your view in the dark!
 - **[Disable-Cabin-Fever](https://github.com/WulfMarius/Disable-Cabin-Fever)** by **WulfMarius**
-  - Disable cabin fever entirely on all experience modes!
+  - Dislike cabin fever? This mod turns it off!
+- **[Disable-Camera-Sway](https://github.com/WulfMarius/Disable-Camera-Sway)** by **WulfMarius**
+  - This mod prevents automatic camera movements in the absence of user input.
 - **[Disable-Chromatic-Aberration](https://github.com/WulfMarius/Disable-Chromatic-Aberration)** by **WulfMarius**
   - Removes [the annoying camera effect](https://en.wikipedia.org/wiki/Chromatic_aberration) that causes colors to separate near the edges of your screen!
+- **[DisableBreathEffect](https://github.com/zeobviouslyfakeacc/DisableBreathEffect)** by **zeobviouslyfakeacc**
+  - Remove the breath cloud that keeps obstructing your view in the dark!
 - **[Durable-Whetstone](https://github.com/WulfMarius/Durable-Whetstone)** by **WulfMarius**
   - Greatly increases the durability of whetstones!
 - **[EnableFeatProgressInCustomMode](https://github.com/zeobviouslyfakeacc/EnableFeatProgressInCustomMode)** by **zeobviouslyfakeacc**
     - The v1.29 update turned off Feat progress in custom mode games - this mod turns it back on!
-- **[EnableStatusBarPercentages](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
+- **[EnableStatusBarPercentages](https://github.com/zeobviouslyfakeacc/EnableStatusBarPercentages)** by **zeobviouslyfakeacc**
   - In the first aid screen, shows a percentage value of how cold, tired, thirsty and hungry you are.
-- **[FasterActionRedux](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+- **[Faster Searching](https://github.com/MikeyPdog/TLD-Minimods/)** by **MikeyPdog**
+  - Search containers instantly if they're empty and a lot quicker if they contain items.
+- **[FasterActionRedux](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - This mod greatly speeds up many interactions that would otherwise result in you waiting!
+- **[Fire-Pack](https://github.com/WulfMarius/Fire-Pack)** by **WulfMarius**
+  - This mod allows to build an "Ember Box" for carrying embers!
+- **[Flint](https://github.com/lucasio6/Flint)** by **lucasio6**
+  - This mod adds flint stones as a firestarter item!
 - **[Food-Pack](https://github.com/WulfMarius/Food-Pack)** by **WulfMarius**
   - Enhance your diet with these awesome new food items!
-- **[FreeLookInCars](https://github.com/WulfMarius/FreeLookInCars)** by **WulfMarius**
-  - Lets you look out the back window in cars!
+- **[Free-Look-In-Cars](https://github.com/WulfMarius/Free-Look-In-Cars)** by **WulfMarius**
+  - Lets you look out the back window of cars!
+- **[Frostbite Not Permanent](https://github.com/MikeyPdog/TLD-Minimods/)** by **MikeyPdog**
+  - This mod makes frostbite no longer permanent. Instead, you'll just take 20% condition damage immediately.
+- **[GearDecayModifier](https://github.com/Xpazeman/tld-gear-decay-modifier)** by **Xpazeman**
+  - This mod lets you change how quickly different types of items decay!
 - **[Home-Improvement](https://github.com/WulfMarius/Home-Improvement)** by **WulfMarius**
   - Want to clean up your base by repairing wooden drawers and cleaning up paper scraps? This mod is for you! 
-- **[Hunger Revamped](https://github.com/zeobviouslyfakeacc/HungerRevamped)** by **zeobviouslyfakeacc**
+- **[HungerRevamped](https://github.com/zeobviouslyfakeacc/HungerRevamped)** by **zeobviouslyfakeacc**
   - Greatly improves the hunger system by separating hunger and stored calories! No more 600 calories per day!
 - **[Instrument-Pack](https://github.com/WulfMarius/Instrument-Pack)** by **WulfMarius**
   - Learn to play your favourite songs on the guitar while sitting around the campfire.
+- **[InterloperRegionSelection](https://github.com/zeobviouslyfakeacc/InterloperRegionSelection)** by **zeobviouslyfakeacc**
+  - Lets you select your starting region when starting a new Interloper game.
+- **[KeroseneLampTweaks](https://github.com/Xpazeman/tld-kerosene-lamp-tweaks)** by **Xpazeman**
+  - This mod lets you modify the rate of fuel consumption for kerosene lamps.
+- **[Less Calories Needed](https://github.com/MikeyPdog/TLD-Minimods/)** by **MikeyPdog**
+  - This mod makes you consume just half as much food as usual.
+- **[Less Effective Repairs](https://github.com/MikeyPdog/TLD-Minimods/)** by **MikeyPdog**
+  - This mod makes repairing clothing only restore half as much condition.
+- **[Lint](https://github.com/lucasio6/Lint)** by **lucasio6**
+  - This mod adds lint as an accelerant.
 - **[Lonely-Orca](https://github.com/WulfMarius/Lonely-Orca)** by **WulfMarius**
   - Can you spot the lonely orca living in Desolation Point?
-- **[MapTweaks](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+- **[Map-Maker-Tools](https://github.com/WulfMarius/Map-Maker-Tools)** by **WulfMarius**
+  - This mod adds commands to the DeveloperConsole that aid in mapping the terrain.
+- **[MapTweaks](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - Increases the map reveal radius and lets you turn on automatic mapping without using charcoal!
 - **[MouseMod](https://github.com/MikeyPdog/TLD-MouseMod)** by **MikeyPdog**
   - This mod lets you enable or disable mouse acceleration and smoothing!
 - **[Preselect-Struggle-Weapon](https://github.com/WulfMarius/Preselect-Struggle-Weapon)** by **WulfMarius**
   - Decide which weapon you will use in a wolf struggle in the comfort of your cabin.
-- **[Relentless Night](http://www.moddb.com/mods/relentlessnight)** by **ShieldHeart**
+- **[Quicker Mapping](https://github.com/MikeyPdog/TLD-Minimods/)** by **MikeyPdog**
+  - This mod makes mapping take only 1 in-game minute rather than 15!
+- **[RelentlessNight](https://github.com/Shield-Heart/RelentlessNight)** by **ShieldHeart**
   - The earth's rotation is slowing down, making days and nights longer. The player must take advantage of the longer days and the warmer temperatures to prepare for the next even longer and colder dark.
   - Eventually, the planet becomes tidally locked with the sun, leaving you in perpetual darkness. How long will you survive?
-- **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
+- **[RememberBreakDownItem](https://github.com/zeobviouslyfakeacc/RememberBreakDownItem)** by **zeobviouslyfakeacc**
   - Remembers the tool you've last used to break down that item.
   - Tired of having to switch from the hatchet to 'no tool' when breaking down branches? Then this mod is for you!
 - **[Remove-Campfire](https://github.com/WulfMarius/Remove-Campfire)** by **WulfMarius**
   - No more littering the world with burnt out campfires! Taking charcoal will now also remove campfires entirely.
-- **[Show-Map-Location](https://github.com/WulfMarius/Show-Map-Location/)** by **WulfMarius**
+- **[ShorterReadingIntervals](https://github.com/zeobviouslyfakeacc/ShorterReadingIntervals)** by **zeobviouslyfakeacc**
+  - This mod lets you read in 15- or 30-minute intervals, and you'll no longer lose any reading progress if you're interrupted.
+- **[Show-Map-Location](https://github.com/WulfMarius/Show-Map-Location)** by **WulfMarius**
   - Shows you where you are on the in-game map!
-- **[SkipIntroRedux](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+- **[Silent-Aurora](https://github.com/WulfMarius/Silent-Aurora)** by **WulfMarius**
+  - Removes the aurora music that just *always* plays when an aurora appears.
+- **[SkipIntroRedux](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - Skips the opening disclaimer and the intro to get you into the main menu as fast as possible!
-- **[StruggleTweaks](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+- **[Solstice](https://github.com/WulfMarius/Solstice)** by **WulfMarius**
+  - This mod changes to the length of the day over time, resulting in a summer solstice ("longest day") and winter solstice ("shortest day").
+  - This will have also have an effect on how bright and cold it is.
+- **[Sort-Fire-Starters](https://github.com/WulfMarius/Sort-Fire-Starters)** by **WulfMarius**
+  - This mod sorts fire starting items in an order that makes sense.
+- **[Sprint Costs Food](https://github.com/MikeyPdog/TLD-Minimods/)** by **MikeyPdog**
+  - This mod makes sprinting use 5 times as much food as normal
+- **[Starving Hurts](https://github.com/MikeyPdog/TLD-Minimods/)** by **MikeyPdog**
+  - This mod causes starving to inflict 5 times as much damage
+- **[StruggleTweaks](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - Lets you change how much damage you do to wolves during a struggle!
+- **[TLD-Bugfixes](https://github.com/zeobviouslyfakeacc/TLD-Bugfixes)** by **zeobviouslyfakeacc**
+  - Fixes a number of bugs and exploits that have been in the game for a long time and that Hinterland just doesn't seem to want to fix.
+  - Ex: Weapon sway, swapped head clothing slots, falling cupboard doors and shelves, custom mode bugs, mapping bugs, and many more!
 - **[TimeAccelerator](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - Speed up... *everything*! You can change the acceleration speed and even assign a button to enable / disable the acceleration through the mod's config file.
 - **[Toggle-HUD](https://github.com/WulfMarius/Toggle-HUD)** by **WulfMarius**
   - The HUD will not disappear automatically after some time, but stay until you disable it again.
-- **[TweakRabbits](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+- **[TweakRabbits](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - Lets you change what happens to rabbits when they're hit by a stone! You can change the stun duration or even make stones kill rabbits right away.
-- **[UModTld](http://ubersoft.org/umodtld/)** by **UberFoX** and **FINDarkside**
+- **[UModTld](http://ubersoft.org/umodtld/)** by **UberFoX**
   - An alternative console and cheating tool, with a few extra features such as adding jumping and enabling stacking of items!
-- **[WeaponCrosshair](https://github.com/alextheregent/tld-GameTweaks)** by **AlexTheRegent**
+- **[WeaponCrosshair](https://github.com/AlexTheRegent/tld-GameTweaks)** by **AlexTheRegent**
   - Shows the crosshair when throwing stones or - if enabled - even when using the bow or rifle!
-- **[WildlifeBegone](https://github.com/zeobviouslyfakeacc/MiniMods)** by **zeobviouslyfakeacc**
+- **[WeightTweaks](https://github.com/Xpazeman/tld-weight-tweaks)** by **Xpazeman**
+  - This mod lets you modify item weights and change how much you can carry.
+- **[WildlifeBegone](https://github.com/zeobviouslyfakeacc/WildlifeBegone)** by **zeobviouslyfakeacc**
   - Drastically reduces the number of animals you'll encounter and increases their respawn times. No more 3 days wolf respawns!
+- **[Wolfhat](https://github.com/lucasio6/WolfHat)** by **lucasio6**
+  - This mod adds a new clothing item - a wolf hat, created from cured wolf hides and guts!
+- **[Wooden sattuettes](https://github.com/nbakulev/Woodenstatuettes)** by **nbakulev**
+  - This mod adds decorative statuettes that you can craft from wood!
 
 If you've created a mod and would like it to be included in this list, please contact me! 😃 
 
@@ -98,6 +162,8 @@ If you've created a mod and would like it to be included in this list, please co
   - This mod lets you customize which items you want to start a new game with.
 - **[BowDrill](https://github.com/felipeds/TLDBowDrill)** by **felipeds**
   - This mod lets you craft a new fire starting item: a bow drill!
+- **[Custom Nomad](https://github.com/MikeyPdog/TLD-CustomNomad)** by **MikeyPdog**
+  - Can't get yourself to do the Nomad challenge because it's just *too boring*? Ramp up the difficulty with this cool mod!
 - **[FasterActionMod](https://github.com/felipeds/FasterActionMod)** by **felipeds**
   - This mod greatly speeds up many interactions that result in you waiting!
 - **[Quick-Wittted](https://github.com/felipeds/Quick-Wittted)** by **felipeds**
